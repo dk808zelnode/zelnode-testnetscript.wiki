@@ -10,8 +10,7 @@ This guide will be using the install script using Hetzner's VPS platform
   * Basic | 2vCore | 4GB RAM | 50GB SSD | 2.5TB total monthly bandwidth @ 100mbps+
 ## Setting up Control Wallet
 1. Login to your Zelcore account and set automatic log out to never.
-![](![Screenshot_9](https://user-images.githubusercontent.com/47246006/75711254-ecfd2500-5c7a-11ea-9f12-17961ddcafb3.png))
-## 
+![](![Screenshot_9](https://user-images.githubusercontent.com/47246006/75711438-4402fa00-5c7b-11ea-9bcc-f63160d9de7f.png))
 
 
 
