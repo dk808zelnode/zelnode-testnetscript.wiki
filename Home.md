@@ -78,11 +78,29 @@ _*Note you will be prompted to add user info after you create a password. Just l
 **8. Open up a text editor such as notepad and copy paste the Zelnode private key, transaction id, and the output index just as I have it in image below. This will make it easier to just copy and paste when you run the install script as it will prompt you for this info during the install. Save and continue. Assuming you have waited 100 confirms since making the collateral transaction click Activate my Zelnode if not click on the X and you could start it once you have the confirmations.**
 
 ![Screenshot_5](https://user-images.githubusercontent.com/47246006/75776706-57f53d00-5d09-11ea-8af7-288e58405099.png)
-
-
-
-
 ##
+**9. Back on your SSH client log back in to your VPS but this time as the user you created. Do not login as root. Once logged in run the following command and install will begin**
+> wget https://raw.githubusercontent.com/dk808/deterministic-zelnode-script/master/install.sh && bash -i install.sh
+##
+**10. Script will prompt you the list below.**
+  * **Confirmation of SSH port you're using select yes unless you changed it**
+  * **Confirmation of IP address of VPS script detected**
+  * **To add swap space if none is detected**
+  * **Zelnode Private Key(this is first value you copied to the text editor)**
+  * **Zelnode Collateral TxID(second value on text editor)**
+  * **Collateral TxID output index(last value on the text editor)**
+  * **Before Zelflux installs it will ask if you want admin privileges and I highly recommend you select Yes**
+  * **Your ZelID** _You could find this under Apps in your Zelcore wallet._
+  * **Name for tmux session your Zelflux will be running under. Keep it simple e.g zelflux.
+## 
+**At the end of the install it will give some tips on a few commands and IPaddress and port for you to enter as your url on Chrome to access Zelflux. Once the refresh loop ends at end of script wait about 5-10 min and enter `zelcash-cli getzelnodestatus` to check status of your Zelnode. You are now a Zelnode op. Any further support please join [Zel's Discord](https://discord.gg/xhdMgwc)**
+
+**Any donations are welcome and appreciated** 
+BTC 18i3ba5wkG8XoYT3y8JP58yWwvMgEkHNHK
+ZEL t1RaebuW5iav8QBVwuZ7WCx5SCaYm2WH2Sk
+ETH 0x9ec5f94f680da4f0be8b6492020c84d60f99b5b7
+LTC LSvzrnPmpvNb4M9D9GHgMA3HA8ixQjigsT
+
 
 
 
