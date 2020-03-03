@@ -91,7 +91,7 @@ _*Note you will be prompted to add user info after you create a password. Just l
   * **Collateral TxID output index(last value on the text editor)**
   * **Before Zelflux installs it will ask if you want admin privileges and I highly recommend you select Yes**
   * **Your ZelID** _You could find this under Apps in your Zelcore wallet._
-  * **Name for tmux session your Zelflux will be running under. Keep it simple e.g zelflux.
+  * **Name for tmux session your Zelflux will be running under. Keep it simple e.g zelflux.**
 ## 
 **At the end of the install it will give some tips on a few commands and IPaddress and port for you to enter as your url on Chrome to access Zelflux. Once the refresh loop ends at end of script wait about 5-10 min and enter `zelcash-cli getzelnodestatus` to check status of your Zelnode. You are now a Zelnode op. Any further support please join [Zel's Discord](https://discord.gg/xhdMgwc)**
 
