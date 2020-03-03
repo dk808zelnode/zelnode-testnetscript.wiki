@@ -95,11 +95,14 @@ _*Note you will be prompted to add user info after you create a password. Just l
 ## 
 **At the end of the install it will give some tips on a few commands and IPaddress and port for you to enter as your url on Chrome to access Zelflux. Once the refresh loop ends at end of script wait about 5-10 min and enter `zelcash-cli getzelnodestatus` to check status of your Zelnode. You are now a Zelnode op. Any further support please join [Zel's Discord](https://discord.gg/xhdMgwc)**
 
-**Any donations are welcome and appreciated** 
-BTC 18i3ba5wkG8XoYT3y8JP58yWwvMgEkHNHK
-ZEL t1RaebuW5iav8QBVwuZ7WCx5SCaYm2WH2Sk
-ETH 0x9ec5f94f680da4f0be8b6492020c84d60f99b5b7
-LTC LSvzrnPmpvNb4M9D9GHgMA3HA8ixQjigsT
+![Screenshot_6](https://user-images.githubusercontent.com/47246006/75780666-a823cd80-5d10-11ea-855b-ab45e6b1d2c8.png)
+
+**Any donations are welcomed and appreciated. Thanks.**
+CruxID: dk808@zel.crux
+BTC: 18i3ba5wkG8XoYT3y8JP58yWwvMgEkHNHK
+ZEL: t1RaebuW5iav8QBVwuZ7WCx5SCaYm2WH2Sk
+ETH: 0x9ec5f94f680da4f0be8b6492020c84d60f99b5b7
+LTC: LSvzrnPmpvNb4M9D9GHgMA3HA8ixQjigsT
 
 
 
