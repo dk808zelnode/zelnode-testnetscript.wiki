@@ -25,18 +25,63 @@ This guide will be using the install script using Hetzner's VPS platform
 ##
 **4. Click on Receiving Address and copy one of your transparent address you want to send your collateral to. Send the exact amount of Zel for your Zelnode collateral to the transparent address you just copied all in one transaction no more no less. Keep in mind with this upgrade to deterministic Zelnodes you now how to wait 100 confirmations(3.5 hours) before starting your Zelnode. So before moving on to the next step go do something and kill some time.**
 ## 
-**5. Now time to setup the Zelnode on the VPS. Whether you use Vultr, Digital Ocean, or Hetzner make sure you select the right server with the hardware specs you need for the Zelnode you are trying to setup. You will fail to get the Zelnode on the network if you try on a server that doesn't meet the requirements. Following images are from Hetzner and for a Super Zelnode. Select a location, choose Ubuntu 18.04 as your OS(recommended), name your server, and create and buy.**
+**5. Now time to setup the Zelnode on the VPS. Whether you use Vultr, Digital Ocean, or Hetzner make sure you select the right server with the hardware specs you need for the Zelnode you are trying to setup. You will fail to get the Zelnode on the network if you try on a server that doesn't meet the requirements. Following images are from Vultr and for a Basic Zelnode.**
+  * **Deploy new server**
+  * **Select a location**
+  * **Choose Ubuntu 18.04 as your OS(recommended)**
+  * **Name your server, and deploy**
 
-![Screenshot_2](https://user-images.githubusercontent.com/47246006/75742670-32dddb80-5cc3-11ea-9326-ec91f66fe2f2.png)
-![Screenshot_4](https://user-images.githubusercontent.com/47246006/75742680-38d3bc80-5cc3-11ea-80f5-3dbaecc02124.png)
-![Screenshot_5](https://user-images.githubusercontent.com/47246006/75742696-3cffda00-5cc3-11ea-90d9-300236f70c29.png)
-![Screenshot_6](https://user-images.githubusercontent.com/47246006/75742713-48530580-5cc3-11ea-8196-a6ff05581051.png)
-![Screenshot_7](https://user-images.githubusercontent.com/47246006/75742718-4be68c80-5cc3-11ea-843f-6b74ab61d68b.png)
-![Screenshot_8](https://user-images.githubusercontent.com/47246006/75742721-5012aa00-5cc3-11ea-8645-1b53c4cc7f71.png)
+**Will not go into how to use SSH keys but will recommend for you to look it up. Once server is ready click on it to get server info.**
+
+![Screenshot_9](https://user-images.githubusercontent.com/47246006/75767686-0bedcc80-5cf8-11ea-89a1-5086fca8a08d.png)
+![Screenshot_10](https://user-images.githubusercontent.com/47246006/75767676-0abc9f80-5cf8-11ea-8fef-340ab10ad1c7.png)
+![Screenshot_11](https://user-images.githubusercontent.com/47246006/75768580-794e2d00-5cf9-11ea-8721-0fde5055bf89.png)
+![Screenshot_12](https://user-images.githubusercontent.com/47246006/75767682-0b553600-5cf8-11ea-95a6-96b0fe191173.png)
+![Screenshot_13](https://user-images.githubusercontent.com/47246006/75767684-0bedcc80-5cf8-11ea-8932-95e10fe510a2.png)
+![Screenshot_1](https://user-images.githubusercontent.com/47246006/75769639-63416c00-5cfb-11ea-91eb-473bdcf996a7.png)
 ## 
-**5. In the Zelnodes section which is in the bottom right select the Zelnode Wizard to start your Zelnode configuration.**
+
+**5. To access your server open up your SSH client and add your IP address. Will be using MobaXterm for this guide.**
+  * **Click Session**
+  * **SSH as your session type**
+  * **Your VPS IP address in Remote Host and give it a name under Bookmark Settings**
+
+![Screenshot_6](https://user-images.githubusercontent.com/47246006/75771775-7d7d4900-5cff-11ea-8703-59c800635665.png)
+![Screenshot_7](https://user-images.githubusercontent.com/47246006/75771777-7e15df80-5cff-11ea-86b7-9d9435fb63bc.png)
+![Screenshot_8](https://user-images.githubusercontent.com/47246006/75771780-7e15df80-5cff-11ea-9bf9-45c5e472b6d7.png)
+##
+**6. Login as root, copy password you got from your VPS provider, and right click and paste. You won't see password being typed out but it's there so hit enter after pasting. Create a user, add user to the sudo group, add snapd(usually installed), install docker with snap, create docker group, add user to the docker group, and reboot. List of commands to do all this.**
+  * **adduser USERNAME** _Change USERNAME to name of your choice and replace USERNAME with one you chose in following commands._
+  * **adduser USERNAME sudo**
+  * **apt update && apt install snapd -y** _Could skip this if using Ubuntu as it's installed by default_
+  * **snap install docker**
+  * **groupadd docker**
+  * **adduser USERNAME docker**
+  * **reboot**
+
+_*Note you will be prompted to add user info after you create a password. Just leave them blank and hit enter it is not required._
+
+![Screenshot_14](https://user-images.githubusercontent.com/47246006/75774321-9a684b00-5d04-11ea-94ac-e6c6b63d7abd.png)
+##
+**7. Back to your full node on Zelcore. In the Zelnodes section which is in the bottom right select the Zelnode Wizard to start your Zelnode configuration. You will be prompted to backup keys but since you did it earlier you could just select skip.** 
+  * **Select the tier** 
+  * **Add your VPS IP address in front of the port(Ctrl+v to paste)** 
+  * **Select the available output**
+  * **Give the Zelnode an alias**
 
 ![Screenshot_1](https://user-images.githubusercontent.com/47246006/75741303-0d4ed300-5cbf-11ea-9124-5171b7852974.png)
+![Screenshot_1](https://user-images.githubusercontent.com/47246006/75775764-8114ce00-5d07-11ea-8da3-a82dfd41fd83.png)
+![Screenshot_2](https://user-images.githubusercontent.com/47246006/75775762-807c3780-5d07-11ea-9d99-2e579a26e2bd.png)
+![Screenshot_3](https://user-images.githubusercontent.com/47246006/75775763-8114ce00-5d07-11ea-9073-387d533eac27.png)
+![Screenshot_4](https://user-images.githubusercontent.com/47246006/75775982-f08abd80-5d07-11ea-8f86-466847e8114c.png)
+##
+**8. Open up a text editor such as notepad and copy paste the Zelnode private key, transaction id, and the output index just as I have it in image below. This will make it easier to just copy and paste when you run the install script as it will prompt you for this info during the install. Save and continue. Assuming you have waited 100 confirms since making the collateral transaction click Activate my Zelnode if not click on the X and you could start it once you have the confirmations.**
+
+![Screenshot_5](https://user-images.githubusercontent.com/47246006/75776706-57f53d00-5d09-11ea-8af7-288e58405099.png)
+
+
+
+
 ##
 
 
